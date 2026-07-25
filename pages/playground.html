@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bhupender Singh Negi - Interactive ML Simulator Playground. Adjust learning rates, epochs, batch sizes.">
+    <title>Bhupender Singh Negi | ML Playground</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Link Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Background Decor (Glow Orbs) -->
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-wrapper">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <span class="logo-accent">&lt;</span>B. S. Negi<span class="logo-accent"> /&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="playground.html" class="nav-link active">ML Playground</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta-wrapper">
+                <a href="contact.html" class="btn-primary btn-sm">Hire Me</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <ul class="drawer-links">
+            <li><a href="../index.html" class="drawer-link">Home</a></li>
+            <li><a href="experience.html" class="drawer-link">Experience</a></li>
+            <li><a href="projects.html" class="drawer-link">Projects</a></li>
+            <li><a href="skills.html" class="drawer-link">Skills</a></li>
+            <li><a href="playground.html" class="drawer-link">ML Playground</a></li>
+            <li><a href="contact.html" class="drawer-link">Contact</a></li>
+            <li><a href="contact.html" class="btn-primary">Hire Me</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main class="subpage-main">
+        <!-- Subpage Header Banner -->
+        <section class="subpage-header container">
+            <div class="badge-glow">Sandbox</div>
+            <h1 class="subpage-title">ML Training <span class="gradient-text">Simulator</span></h1>
+            <p class="subpage-subtitle">Run training passes in real-time, modify neural network properties, and watch cost curves converge.</p>
+        </section>
+
+        <!-- ML Playground Simulator (Interactive Component) -->
+        <section id="playground" class="playground-section" style="padding-top: 0;">
+            <div class="container">
+                <div class="playground-layout glass-panel">
+                    <!-- Controls Panel -->
+                    <div class="control-panel">
+                        <h3 class="panel-heading">Training Hyperparameters</h3>
+                        
+                        <div class="control-group">
+                            <label for="lr-slider" class="control-label">
+                                <span>Learning Rate</span>
+                                <span class="control-val" id="lr-val">0.01</span>
+                            </label>
+                            <input type="range" id="lr-slider" min="0.001" max="0.1" step="0.005" value="0.01" class="slider">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="epochs-slider" class="control-label">
+                                <span>Epochs</span>
+                                <span class="control-val" id="epochs-val">50</span>
+                            </label>
+                            <input type="range" id="epochs-slider" min="10" max="100" step="5" value="50" class="slider">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="batch-slider" class="control-label">
+                                <span>Batch Size</span>
+                                <span class="control-val" id="batch-val">32</span>
+                            </label>
+                            <input type="range" id="batch-slider" min="8" max="128" step="8" value="32" class="slider">
+                        </div>
+
+                        <button class="btn-primary btn-full" id="btn-train">
+                            <span class="btn-text">Train Model</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-play icon-spin-container"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                        </button>
+                    </div>
+
+                    <!-- Visualization Panel -->
+                    <div class="visual-panel">
+                        <div class="chart-header">
+                            <div class="chart-tabs">
+                                <span class="chart-tab active" id="tab-loss">Training Loss</span>
+                                <span class="chart-tab" id="tab-acc">Validation Accuracy</span>
+                            </div>
+                            <div class="chart-metrics">
+                                <div class="metric-item">Epoch: <span id="current-epoch">0</span></div>
+                                <div class="metric-item">Value: <span id="current-value">0.0000</span></div>
+                            </div>
+                        </div>
+                        
+                        <div class="chart-container">
+                            <svg viewBox="0 0 500 200" class="chart-svg" id="chart-svg">
+                                <!-- Grid Lines -->
+                                <line x1="40" y1="10" x2="40" y2="180" stroke="#E2E8F0" stroke-width="1"/>
+                                <line x1="40" y1="180" x2="480" y2="180" stroke="#E2E8F0" stroke-width="1"/>
+                                <line x1="40" y1="95" x2="480" y2="95" stroke="#E2E8F0" stroke-dasharray="4" stroke-width="1"/>
+                                <line x1="40" y1="10" x2="480" y2="10" stroke="#E2E8F0" stroke-dasharray="4" stroke-width="1"/>
+                                
+                                <!-- Dynamic Paths -->
+                                <path id="loss-path" d="" fill="none" stroke="#0F2E46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path id="acc-path" d="" fill="none" stroke="#0D9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                                
+                                <!-- Hovering Tracking Dot -->
+                                <circle id="tracker-dot" cx="40" cy="180" r="5" fill="#1F3E5A" style="display:none; filter: drop-shadow(0 0 4px rgba(15,46,70,0.3))"/>
+                            </svg>
+                        </div>
+
+                        <div class="training-console" id="training-console">
+                            <div class="console-line text-muted">&gt;&gt; Ready to compile network optimizer...</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; 2026 Bhupender Singh Negi. All rights reserved.</p>
+            <p class="design-credit">Designed & Engineered with &hearts; for Agentic AI</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bhupender Singh Negi - Technical Projects, API Optimizers, Indexing Engines, and Social Recommendation Platforms.">
+    <title>Bhupender Singh Negi | Projects</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Link Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <style>
+        /* Additional Custom styles for visual mockups in Project Cards */
+        .project-mockup-banner {
+            width: 100%;
+            height: 160px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .mockup-p1 {
+            background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+        }
+        .mockup-p2 {
+            background: linear-gradient(135deg, #4E65FF 0%, #92EFFD 100%);
+        }
+        .mockup-p3 {
+            background: linear-gradient(135deg, #7F00FF 0%, #E100FF 100%);
+        }
+        
+        .mockup-svg-wrap {
+            width: 80%;
+            height: 80%;
+            opacity: 0.85;
+        }
+        
+        .project-card-body {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .project-meta-wrap {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .project-card-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.25;
+        }
+        
+        .project-category-tag {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        
+        .cat-personal {
+            color: var(--color-primary);
+            background: rgba(15, 46, 70, 0.05);
+            border: 1px solid rgba(15, 46, 70, 0.12);
+        }
+        
+        .cat-hackathon {
+            color: var(--color-success);
+            background: rgba(13, 148, 136, 0.05);
+            border: 1px solid rgba(13, 148, 136, 0.12);
+        }
+        
+        .project-bullets-list {
+            padding-left: 1.2rem;
+            list-style-type: square;
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+        
+        .project-tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.8rem;
+        }
+        
+        .project-tech-pill {
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--color-purple);
+            background: var(--bg-surface-opaque);
+            border: 1px solid var(--border-color);
+            padding: 0.2rem 0.6rem;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Decor (Glow Orbs) -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-wrapper">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <span class="logo-accent">&lt;</span>B. S. Negi<span class="logo-accent"> /&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="playground.html" class="nav-link">ML Playground</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta-wrapper">
+                <a href="contact.html" class="btn-primary btn-sm">Hire Me</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <ul class="drawer-links">
+            <li><a href="../index.html" class="drawer-link">Home</a></li>
+            <li><a href="experience.html" class="drawer-link">Experience</a></li>
+            <li><a href="projects.html" class="drawer-link">Projects</a></li>
+            <li><a href="skills.html" class="drawer-link">Skills</a></li>
+            <li><a href="playground.html" class="drawer-link">ML Playground</a></li>
+            <li><a href="contact.html" class="drawer-link">Contact</a></li>
+            <li><a href="contact.html" class="btn-primary">Hire Me</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main class="subpage-main">
+        <!-- Subpage Header Banner -->
+        <section class="subpage-header container">
+            <div class="badge-glow">Portfolio</div>
+            <h1 class="subpage-title">Technical <span class="gradient-text">Projects</span></h1>
+            <p class="subpage-subtitle">Custom implementations, hackathon models, and AI engines engineered to resolve industry bottlenecks.</p>
+        </section>
+
+        <!-- Projects Grid Section -->
+        <section class="projects-section container" style="padding-top: 0;">
+            <div class="metrics-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+                
+                <!-- Project 1: Enterprise API Optimizer -->
+                <div class="glass-panel" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div class="project-mockup-banner mockup-p1">
+                        <svg class="mockup-svg-wrap" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Visual representation of RAG node pruning -->
+                            <rect x="5" y="5" width="20" height="8" rx="2" fill="white" fill-opacity="0.3"/>
+                            <rect x="40" y="5" width="20" height="8" rx="2" fill="white" fill-opacity="0.3"/>
+                            <rect x="75" y="5" width="20" height="8" rx="2" fill="white" fill-opacity="0.3"/>
+                            <circle cx="50" cy="30" r="6" fill="white" fill-opacity="0.8"/>
+                            <line x1="15" y1="13" x2="45" y2="26" stroke="white" stroke-width="1" stroke-dasharray="2"/>
+                            <line x1="85" y1="13" x2="55" y2="26" stroke="white" stroke-width="1"/>
+                            <line x1="50" y1="13" x2="50" y2="24" stroke="white" stroke-width="1" stroke-opacity="0.4"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-meta-wrap">
+                            <h2 class="project-card-title">Enterprise API Knowledge Graph &amp; Token Optimizer</h2>
+                            <span class="project-category-tag cat-personal">Personal Project</span>
+                        </div>
+                        <ul class="project-bullets-list">
+                            <li>Pioneered a <strong>Semantic Pruning</strong> algorithm within a Retrieval-Augmented Generation (RAG) architecture to prevent token explosion and slash API overhead under heavy enterprise loads.</li>
+                            <li>Architected a GenAI knowledge framework to manage <strong>500+ APIs</strong> across 10 distinct operational modules, streamlining information retrieval in complex environments.</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span class="project-tech-pill">Python</span>
+                            <span class="project-tech-pill">LLMs</span>
+                            <span class="project-tech-pill">RAG</span>
+                            <span class="project-tech-pill">Semantic Pruning</span>
+                            <span class="project-tech-pill">Workday APIs</span>
+                            <span class="project-tech-pill">ChromaDB</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Distributed Indexing Engine -->
+                <div class="glass-panel" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div class="project-mockup-banner mockup-p2">
+                        <svg class="mockup-svg-wrap" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Visual representation of parallel worker threads -->
+                            <rect x="5" y="10" width="8" height="20" rx="1" fill="white" fill-opacity="0.8"/>
+                            <rect x="25" y="10" width="8" height="20" rx="1" fill="white" fill-opacity="0.8"/>
+                            <rect x="45" y="10" width="8" height="20" rx="1" fill="white" fill-opacity="0.8"/>
+                            <rect x="65" y="10" width="8" height="20" rx="1" fill="white" fill-opacity="0.3"/>
+                            <rect x="85" y="10" width="8" height="20" rx="1" fill="white" fill-opacity="0.3"/>
+                            <path d="M 13 20 L 25 20 M 33 20 L 45 20 M 53 20 L 65 20 M 73 20 L 85 20" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-meta-wrap">
+                            <h2 class="project-card-title">Distributed AI Query &amp; Indexing Engine</h2>
+                            <span class="project-category-tag cat-hackathon">Amazon ML Hackathon</span>
+                        </div>
+                        <ul class="project-bullets-list">
+                            <li>Scaled document processing throughput by building a distributed multi-modal indexing pipeline with message queues to asynchronously process <strong>1,000+ files</strong> across parallel worker nodes.</li>
+                            <li>Enhanced e-commerce catalog completeness by automating deep entity-value mapping architectures for under-documented product SKUs.</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span class="project-tech-pill">Python</span>
+                            <span class="project-tech-pill">Deep Learning OCR</span>
+                            <span class="project-tech-pill">Pinecone VectorDB</span>
+                            <span class="project-tech-pill">FastAPI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Social Travel Recommender -->
+                <div class="glass-panel" style="overflow: hidden; display: flex; flex-direction: column;">
+                    <div class="project-mockup-banner mockup-p3">
+                        <svg class="mockup-svg-wrap" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Visual representation of WebSockets map connection -->
+                            <circle cx="20" cy="15" r="4" fill="white" fill-opacity="0.9"/>
+                            <circle cx="80" cy="25" r="4" fill="white" fill-opacity="0.9"/>
+                            <circle cx="50" cy="20" r="5" fill="white" fill-opacity="0.5"/>
+                            <path d="M 24 16 Q 50 10 76 24" fill="none" stroke="white" stroke-width="1"/>
+                            <path d="M 24 16 L 45 19 M 55 21 L 76 24" fill="none" stroke="white" stroke-width="1" stroke-dasharray="2"/>
+                        </svg>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-meta-wrap">
+                            <h2 class="project-card-title">AI-Driven Social Travel Recommendation Engine</h2>
+                            <span class="project-category-tag cat-personal">Personal Project</span>
+                        </div>
+                        <ul class="project-bullets-list">
+                            <li>Decreased end-user trip planning coordination latency and time by <strong>60%+</strong> by developing a full-stack recommendation platform.</li>
+                            <li>Engineered real-time, multi-user WebSocket editing capabilities allowing synchronous group updates and interactive route optimization.</li>
+                        </ul>
+                        <div class="project-tech-tags">
+                            <span class="project-tech-pill">Python</span>
+                            <span class="project-tech-pill">Node.js</span>
+                            <span class="project-tech-pill">React</span>
+                            <span class="project-tech-pill">WebSockets</span>
+                            <span class="project-tech-pill">Hybrid RecSys</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; 2026 Bhupender Singh Negi. All rights reserved.</p>
+            <p class="design-credit">Designed & Engineered with &hearts; for Agentic AI</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

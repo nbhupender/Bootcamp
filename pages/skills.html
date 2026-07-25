@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bhupender Singh Negi - Technical Skills, Education and Awards.">
+    <title>Bhupender Singh Negi | Skills</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Link Styles -->
+    <link rel="stylesheet" href="../css/style.css">
+    
+    <style>
+        .awards-grid {
+            margin-top: 5rem;
+        }
+        
+        .awards-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .award-card {
+            padding: 2rem;
+            background: #FFFFFF;
+        }
+        
+        .award-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+        
+        .award-title {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+        
+        .award-date {
+            font-size: 0.85rem;
+            color: var(--color-primary);
+            font-weight: 600;
+        }
+        
+        .award-desc {
+            font-size: 0.98rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Decor (Glow Orbs) -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-wrapper">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">
+                <span class="logo-accent">&lt;</span>B. S. Negi<span class="logo-accent"> /&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="skills.html" class="nav-link active">Skills</a></li>
+                <li><a href="playground.html" class="nav-link">ML Playground</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cta-wrapper">
+                <a href="contact.html" class="btn-primary btn-sm">Hire Me</a>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <ul class="drawer-links">
+            <li><a href="../index.html" class="drawer-link">Home</a></li>
+            <li><a href="experience.html" class="drawer-link">Experience</a></li>
+            <li><a href="projects.html" class="drawer-link">Projects</a></li>
+            <li><a href="skills.html" class="drawer-link">Skills</a></li>
+            <li><a href="playground.html" class="drawer-link">ML Playground</a></li>
+            <li><a href="contact.html" class="drawer-link">Contact</a></li>
+            <li><a href="contact.html" class="btn-primary">Hire Me</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main class="subpage-main">
+        <!-- Subpage Header Banner -->
+        <section class="subpage-header container">
+            <div class="badge-glow">Expertise</div>
+            <h1 class="subpage-title">Technical <span class="gradient-text">Arsenal</span></h1>
+            <p class="subpage-subtitle">A detailed categorisation of languages, systems, certifications, and academic degrees.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section container" style="padding-top: 0;">
+            <div class="skills-grid">
+                <!-- Generative AI Category -->
+                <div class="skills-category-card glass-panel">
+                    <h3 class="category-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F2E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-cpu"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="15" x2="23" y2="15"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="15" x2="4" y2="15"></line></svg>
+                        Generative AI
+                    </h3>
+                    <div class="skills-tags-wrap">
+                        <span class="skill-pill">LLM Fine-Tuning</span>
+                        <span class="skill-pill">Advanced RAG</span>
+                        <span class="skill-pill">Multi-Agent Orchestration (LangGraph)</span>
+                        <span class="skill-pill">Semantic Pruning</span>
+                        <span class="skill-pill">Prompt Engineering</span>
+                        <span class="skill-pill">Token Optimization</span>
+                    </div>
+                </div>
+
+                <!-- Machine Learning & CV Category -->
+                <div class="skills-category-card glass-panel">
+                    <h3 class="category-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1F3E5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-eye"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+                        Machine Learning &amp; CV
+                    </h3>
+                    <div class="skills-tags-wrap">
+                        <span class="skill-pill">Computer Vision (OpenCV)</span>
+                        <span class="skill-pill">Deep Learning OCR</span>
+                        <span class="skill-pill">Statistical Modeling</span>
+                        <span class="skill-pill">Predictive Analytics</span>
+                        <span class="skill-pill">Evaluation Metrics</span>
+                        <span class="skill-pill">F1-Score &amp; Precision</span>
+                    </div>
+                </div>
+
+                <!-- Languages & Frameworks Category -->
+                <div class="skills-category-card glass-panel">
+                    <h3 class="category-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-terminal"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+                        Languages &amp; Frameworks
+                    </h3>
+                    <div class="skills-tags-wrap">
+                        <span class="skill-pill">Python</span>
+                        <span class="skill-pill">SQL</span>
+                        <span class="skill-pill">C++</span>
+                        <span class="skill-pill">JavaScript</span>
+                        <span class="skill-pill">Node.js</span>
+                        <span class="skill-pill">Excel VBA</span>
+                        <span class="skill-pill">LangChain</span>
+                        <span class="skill-pill">LlamaIndex</span>
+                    </div>
+                </div>
+
+                <!-- Databases & Infra Category -->
+                <div class="skills-category-card glass-panel">
+                    <h3 class="category-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-server"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        Databases &amp; Infra
+                    </h3>
+                    <div class="skills-tags-wrap">
+                        <span class="skill-pill">ChromaDB</span>
+                        <span class="skill-pill">Pinecone</span>
+                        <span class="skill-pill">PostgreSQL</span>
+                        <span class="skill-pill">MongoDB</span>
+                        <span class="skill-pill">Redis</span>
+                        <span class="skill-pill">AWS</span>
+                        <span class="skill-pill">Docker</span>
+                        <span class="skill-pill">Kubernetes</span>
+                        <span class="skill-pill">CI/CD</span>
+                        <span class="skill-pill">WebSockets</span>
+                    </div>
+                </div>
+
+                <!-- Methodologies Category -->
+                <div class="skills-category-card glass-panel">
+                    <h3 class="category-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-check-square"><polyline points="9 11 12 14 22 4"></polyline><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                        Methodologies
+                    </h3>
+                    <div class="skills-tags-wrap">
+                        <span class="cert-pill">Lean Certified</span>
+                        <span class="cert-pill">Six Sigma Green Belt</span>
+                        <span class="cert-pill">5S Repository Maintenance</span>
+                        <span class="cert-pill">Agile/Scrum</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Subsection -->
+            <div class="education-grid" style="margin-top: 5rem;">
+                <div class="section-header text-center">
+                    <h2 class="section-title-sm">Academic Foundations</h2>
+                </div>
+                <div class="education-cards">
+                    <div class="education-card glass-panel">
+                        <div class="edu-header">
+                            <span class="edu-institution">Indian Institute of Technology (IIT), Madras</span>
+                            <span class="edu-date">Partial / Discontinued</span>
+                        </div>
+                        <div class="edu-degree">Tracks in Mathematical Data Science &amp; Statistical Modeling</div>
+                        <p class="edu-desc" style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--text-secondary);">
+                            Core Focus: Finished rigorous foundational curriculum covering linear algebra, calculus, probability, data structures, and statistical data modeling prior to program departure.
+                        </p>
+                    </div>
+                    <div class="education-card glass-panel">
+                        <div class="edu-header">
+                            <span class="edu-institution">Vivekananda Institute of Professional Studies</span>
+                            <span class="edu-date">Graduation: 2025</span>
+                        </div>
+                        <div class="edu-degree">B.Tech in Artificial Intelligence and Data Science</div>
+                        <p class="edu-desc" style="font-size: 0.85rem; margin-top: 0.5rem; color: var(--text-secondary);">
+                            Relevant Coursework: Data Structures &amp; Algorithms, Operating Systems, Database Management Systems (DBMS), Object-Oriented Programming (OOP).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Awards & Achievements Subsection -->
+            <div class="awards-grid">
+                <div class="section-header text-center">
+                    <h2 class="section-title-sm">Awards &amp; Achievements</h2>
+                </div>
+                <div class="awards-cards">
+                    <div class="award-card glass-panel">
+                        <div class="award-header">
+                            <span class="award-title">Top 10% Finisher - Amazon ML Hackathon</span>
+                            <span class="award-date">2024</span>
+                        </div>
+                        <p class="award-desc">Evaluated in the top tier out of thousands of global applicants at the Amazon ML Hackathon for designing an advanced distributed vector search system.</p>
+                    </div>
+                    
+                    <div class="award-card glass-panel">
+                        <div class="award-header">
+                            <span class="award-title">3rd Position Overall - Gen AI Hackathon (Epoch)</span>
+                            <span class="award-date">2025</span>
+                        </div>
+                        <p class="award-desc">Awarded 3rd place overall at IIIT Delhi's Gen AI Hackathon for building novel multi-agent LLM workflow implementations.</p>
+                    </div>
+
+                    <div class="award-card glass-panel">
+                        <div class="award-header">
+                            <span class="award-title">International Robotics Representative - Team India</span>
+                            <span class="award-date">2021</span>
+                        </div>
+                        <p class="award-desc">Selected to lead and represent Team India at RoboCup Japan, deploying real-time edge computing and software-hardware coordination systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; 2026 Bhupender Singh Negi. All rights reserved.</p>
+            <p class="design-credit">Designed & Engineered with &hearts; for Agentic AI</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/script.js"></script>
+</body>
+</html>
